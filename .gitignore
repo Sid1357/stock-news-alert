@@ -1,0 +1,10 @@
+# Ignore virtual environment
+venv/
+__pycache__/
+
+# Ignore IDE settings
+.idea/
+.vscode/
+
+# Ignore environment variables
+.env
